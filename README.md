@@ -56,17 +56,15 @@ Artificial Intelligence, Predictive Analytics, Business Intelligence Automation,
 
 Transforming data into insights, insights into decisions, and decisions into measurable business value.
 
-<!--
-**yordanos26/yordanos26** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Analytics portfolio collection
 
-Here are some ideas to get you started:
+| Case study | Preview | Status |
+|---|---|---|
+| [Healthcare Operations & Revenue Analytics](https://github.com/yordanos26/healthcare-powerbi-analytics_YM) | Five-page browser report | Synthetic case study |
+| [Financial Performance & Forecasting](portfolio/financial-analytics/README.md) | [Dashboard source](portfolio/financial-analytics/dashboard.html) | Synthetic case study |
+| [ServiceNow IT Operations Analytics](portfolio/servicenow-analytics/README.md) | [Dashboard source](portfolio/servicenow-analytics/dashboard.html) | Synthetic case study |
+| [Energy & Power Systems Analytics](portfolio/energy-analytics/README.md) | [Dashboard source](portfolio/energy-analytics/dashboard.html) | Synthetic case study |
+| [Supply Chain & Inventory Analytics](portfolio/supply-chain-analytics/README.md) | [Dashboard source](portfolio/supply-chain-analytics/dashboard.html) | Synthetic case study |
+| [AI-Powered Demand Forecasting](portfolio/predictive-analytics/README.md) | [Dashboard source](portfolio/predictive-analytics/dashboard.html) | Synthetic case study |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Each new case study includes a reproducible CSV, SQL queries, Power BI DAX, Tableau calculated fields and a standalone HTML dashboard. Download dashboard.html to explore it locally. Native BI workbooks are not included. The demand forecasting project uses a seasonal naive baseline with a held-out year; it is not a trained machine learning model.
